@@ -2,4 +2,4 @@
 The following guidance is provided for working with the Los Techies Github Pages site.
 
 # Guidance
-* [Enabling Comments](https://github.com/lostechies/blog/wiki/Comments)
+* [Enabling Comments](https://github.com/lostechies/blog/wiki/Enable-Comments)
