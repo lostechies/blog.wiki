@@ -15,3 +15,5 @@ The `layout` variable is used to specify that this should use the `_layouts/auth
 The `permalink` variable is required to ensure the page is generated in the proper sub-folder (e.g. /johndoe/about.html).  
 
 The `index` variable is used to denote special pages which shouldn't appear in a general listing of author posts.
+
+Note: A set of basic images are available in /assets/images/ for use in creating links for email, rss, and twitter.
