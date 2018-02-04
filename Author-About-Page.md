@@ -1,5 +1,5 @@
 ## Creating Author About Pages
-The `_layouts/author_default.html` template generates a navigation 'About' link with points to the Los Techies about page by default.  To have the 'About' link refer to a personal about page, create an `about.html` page in your author folder with the following front matter:
+The `_layouts/author_default.html` template generates a navigation 'About' link which points to the Los Techies about page by default.  To have the 'About' link refer to a personal about page, create an `about.html` page in your author folder with the following front matter:
 
 ```liquid
 ---
