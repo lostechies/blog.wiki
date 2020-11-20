@@ -49,7 +49,11 @@ The main site uses [Feed.Informer](http://feed.informer.com) to aggregate the ma
 
 Unfortunately the Feed.Informer service doesn't appear to include author information reliably.  As a result, a special construct was necessary to match each aggregated post to the author.  This is the purpose of the ```post-identifier``` collection property in the _config.yml file.  The same code is used for showing the main feed as well as the author-specific feed.  In some cases, it may be necessary to provide a regular expression that matches the post URL for both feeds (e.g. FeedBurner feeds come across as a proxy to the original post).
 
-If for some reason the feed.informer feed does not appear to be updating property (which happens on occasion), you might first check that the generated Jekyll feed (https://lostechies.github.io/blog/feed.xml) is valid by using an online validator.  If that doesn't resolve the issue, contact Derek Greer (dgreer@gmail.com) to diagnosis the issue.
+If for some reason the site doesn't appear to be updating, check the following:
+* Check that the main site feed https://lostechies.github.io/blog/feed.xml and any aggregated feeds are valid using an online rss validator.
+* Check that rss2json.com is retrieving the latest version of the feed.informer aggregate feed (http://feed.informer.com/digests/ZWDBOR7GBI/feeder.rss) by appending t?[timestamp] to the end of the feed where [timestamp] is replaced with the current Unix timestamp.
+
+If the issue can't be resolved, contact Derek Greer (dgreer@gmail.com) to diagnosis the issue.
 
 
 
