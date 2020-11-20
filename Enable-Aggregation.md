@@ -45,9 +45,11 @@ redirect_from:
 
 
 ## The Details
-The main site uses [Feed.Informer](http://feed.informer.com) to aggregate the main Los Techies feed ([https://lostechies.github.io/blog/feed.xml](https://lostechies.github.io/blog/feed.xml)) with author-specific feeds.  The main landing page uses a library named [rss2json](https://rss2json.com) to consume the aggregate feed to display summarized entries for each post.  The title of each post points to a special page which displays the full post on Los Techies along with an external link image for navigating directly to the original post.
+The main site uses [Feed.Informer](http://feed.informer.com) to aggregate the main Los Techies feed ([https://lostechies.github.io/blog/feed.xml](https://lostechies.github.io/blog/feed.xml)) with author-specific feeds.  The main landing page uses a library named [rss2json](https://rss2json.com) to consume the aggregate feed to display summarized entries for each post.  Note that rss2json caches results, so updates are not seen immediately.  The title of each post points to a special page which displays the full post on Los Techies along with an external link image for navigating directly to the original post.
 
 Unfortunately the Feed.Informer service doesn't appear to include author information reliably.  As a result, a special construct was necessary to match each aggregated post to the author.  This is the purpose of the ```post-identifier``` collection property in the _config.yml file.  The same code is used for showing the main feed as well as the author-specific feed.  In some cases, it may be necessary to provide a regular expression that matches the post URL for both feeds (e.g. FeedBurner feeds come across as a proxy to the original post).
+
+If for some reason the feed.informer feed does not appear to be updating property (which happens on occasion), you might first check that the generated Jekyll feed (https://lostechies.github.io/blog/feed.xml) is valid by using an online validator.  If that doesn't resolve the issue, contact Derek Greer (dgreer@gmail.com) to diagnosis the issue.
 
 
 
